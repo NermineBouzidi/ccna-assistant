@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "16:29:36",
+    "original": "2001:0db8:0000:0000:0000:8a2e:0370:7334",
+    "result": "2001:db8::8a2e:370:7334",
+    "operation": "compress",
+    "type": "Reserved/Other"
+  },
+  {
+    "timestamp": "16:29:39",
+    "original": "2001:0db8:0000:0000:0000:8a2e:0370:7334",
+    "result": "2001:0db8:0000:0000:0000:8a2e:0370:7334",
+    "operation": "decompress",
+    "type": "Reserved/Other"
+  },
+  {
+    "timestamp": "16:29:45",
+    "original": "2001:db8::1",
+    "result": "2001:db8::1",
+    "operation": "compress",
+    "type": "Reserved/Other"
+  },
+  {
+    "timestamp": "16:29:47",
+    "original": "2001:db8::1",
+    "result": "2001:0db8:0000:0000:0000:0000:0000:0001",
+    "operation": "decompress",
+    "type": "Reserved/Other"
+  },
+  {
+    "timestamp": "17:08:07",
+    "original": "1080::8:800:200C:417A",
+    "result": "1080::8:800:200c:417a",
+    "operation": "compress",
+    "type": "Global Unicast"
+  }
+]
